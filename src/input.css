@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+    --font-marker: "Alegreya Sans", sans-serif;
+    --font-la: "La Belle Aurore", cursive;
+    --font-Libre: "Libre Baskerville", serif;
+    --font-bitter: "Bitter", serif;
+}
